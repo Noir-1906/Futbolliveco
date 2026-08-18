@@ -1,0 +1,20 @@
+# Maven
+target/
+*.class
+
+# Credenciales — NUNCA subir al repositorio
+src/main/resources/config.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+nb-configuration.xml
+nbactions.xml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
